@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="format-detection" content="telephone=no" />
-  <title>Moon / Candy · 代谢重启一对一私域顾问 | WeChat &amp; WhatsApp</title>
-  <meta name="description" content="少吃还是卡在原地？坚持不了运动又想变轻？添加微信或 WhatsApp 一对一领取同款代谢重启秘诀。Connect via WeChat or WhatsApp for your 1-on-1 Metabolic Glow-Up guide." />
+  <title>Candy · 代谢重启一对一私域顾问 | WeChat &amp; WhatsApp</title>
+  <meta name="description" content="少吃还是卡在原地？坚持不了运动又想变轻？添加微信或 WhatsApp 一对一领取同款代谢重启秘诀。Connect with Candy via WeChat or WhatsApp." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Moon / Candy · 代谢重启一对一私域顾问" />
-  <meta property="og:description" content="支持微信扫码/复制与 WhatsApp 一键直连，发送暗号「逆袭 / GLOW」领取专属秘诀。" />
+  <meta property="og:title" content="Candy · 代谢重启一对一私域顾问" />
+  <meta property="og:description" content="微信扫码 / 复制与 WhatsApp 一键直连，发送暗号「逆袭 / GLOW」领取专属秘诀。" />
   <meta property="og:image" content="https://candy-0987.github.io/glow/avatar.jpg" />
   <meta name="theme-color" content="#FAF7F2" />
   <style>
@@ -49,15 +49,15 @@
     }
 
     .wrap {
-      max-width: 440px;
+      max-width: 460px;
       margin: 0 auto;
-      padding: 20px 16px 36px;
+      padding: 18px 12px 34px;
     }
 
     .top-pill {
       display: flex;
       justify-content: center;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .pill {
@@ -87,7 +87,7 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 24px 20px 22px;
+      padding: 22px 16px 20px;
       box-shadow: var(--shadow);
       position: relative;
       overflow: hidden;
@@ -106,8 +106,8 @@
     }
 
     .avatar-ring {
-      width: 88px;
-      height: 88px;
+      width: 84px;
+      height: 84px;
       margin: 0 auto 10px;
       padding: 3px;
       border-radius: 50%;
@@ -127,23 +127,23 @@
 
     .name {
       margin: 0;
-      font-size: 20px;
+      font-size: 23px;
       font-weight: 800;
-      letter-spacing: 0.2px;
+      letter-spacing: 0.4px;
       color: var(--text);
     }
 
     .subtitle {
-      margin: 4px 0 0;
-      font-size: 13px;
+      margin: 3px 0 0;
+      font-size: 12.5px;
       color: var(--muted);
       font-weight: 500;
     }
 
     .hook-box {
-      margin: 16px 0 14px;
-      padding: 13px 14px;
-      border-radius: 16px;
+      margin: 14px 0 12px;
+      padding: 12px 12px;
+      border-radius: 15px;
       background: var(--rose-soft);
       border: 1px solid #F6DCD7;
       text-align: center;
@@ -151,7 +151,7 @@
 
     .hook-zh {
       margin: 0;
-      font-size: 15.5px;
+      font-size: 15px;
       font-weight: 800;
       color: #8D2B1F;
       line-height: 1.4;
@@ -159,29 +159,29 @@
 
     .hook-en {
       margin: 4px 0 0;
-      font-size: 12px;
+      font-size: 11.5px;
       color: #9A5B52;
-      line-height: 1.4;
+      line-height: 1.38;
     }
 
     .points {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-bottom: 16px;
+      gap: 7px;
+      margin-bottom: 14px;
     }
 
     .point {
       background: #FAF7F3;
       border: 1px solid #F0E8DE;
-      border-radius: 13px;
-      padding: 9px 6px;
+      border-radius: 12px;
+      padding: 8px 4px;
       text-align: center;
     }
 
     .point strong {
       display: block;
-      font-size: 12.5px;
+      font-size: 12px;
       color: var(--text);
       font-weight: 700;
     }
@@ -189,197 +189,154 @@
     .point span {
       display: block;
       margin-top: 2px;
-      font-size: 11px;
+      font-size: 10.5px;
       color: var(--muted);
     }
 
-    .channel-tabs {
+    /* Side-by-side dual QR cards */
+    .dual-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 6px;
-      padding: 5px;
-      border-radius: 14px;
-      background: #F4EFE8;
-      border: 1px solid #EAE0D4;
-      margin-bottom: 14px;
+      gap: 10px;
+      align-items: stretch;
     }
 
-    .tab-btn {
-      border: none;
-      border-radius: 10px;
-      padding: 10px 8px;
-      background: transparent;
-      color: #675E57;
-      font-size: 13.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.16s ease;
+    .qr-col {
+      border-radius: 16px;
+      padding: 11px 9px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
     }
 
-    .tab-btn.active {
-      background: #FFFFFF;
-      color: var(--text);
-      box-shadow: 0 4px 12px rgba(31, 27, 24, 0.08);
+    .qr-col.wx-col {
+      background: #F6FCF8;
+      border: 1.5px solid #BCEAD0;
     }
 
-    .tab-btn.active[data-tab="wx"] {
-      color: #069A4D;
+    .qr-col.wa-col {
+      background: #F4FAF8;
+      border: 1.5px solid #B6E1D5;
     }
 
-    .tab-btn.active[data-tab="wa"] {
+    .col-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .wx-col .col-badge {
+      background: var(--wechat-soft);
+      color: #069349;
+    }
+
+    .wa-col .col-badge {
+      background: var(--wa-soft);
       color: #0E7C6B;
     }
 
-    .channel-panel {
-      display: none;
-    }
-
-    .channel-panel.active {
-      display: block;
-      animation: fadeIn 0.2s ease;
-    }
-
-    .wx-panel {
-      background: #F8FCF9;
-      border: 1.5px dashed #A7E3C1;
-      border-radius: 18px;
-      padding: 15px 14px 14px;
-      text-align: center;
-    }
-
-    .wa-panel {
-      background: #F5FBF8;
-      border: 1.5px dashed #9BD9C7;
-      border-radius: 18px;
-      padding: 15px 14px 14px;
-      text-align: center;
-    }
-
-    .wx-label {
-      font-size: 12px;
-      color: #3A7D56;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-    }
-
-    .wa-label {
-      font-size: 12px;
-      color: #0F7665;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-    }
-
-    .qr-card {
-      margin: 10px auto 12px;
-      width: 232px;
-      max-width: 100%;
+    .qr-frame {
+      width: 100%;
+      aspect-ratio: 1 / 1;
       background: #FFFFFF;
-      border: 1px solid #DCEFE3;
-      border-radius: 16px;
-      padding: 10px;
-      box-shadow: 0 8px 20px rgba(7, 193, 96, 0.08);
+      border: 1px solid #E2EFE7;
+      border-radius: 12px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: zoom-in;
+      box-shadow: 0 6px 14px rgba(18, 36, 26, 0.05);
+      overflow: hidden;
     }
 
     .qr-img {
       width: 100%;
-      height: auto;
+      height: 100%;
+      object-fit: contain;
       display: block;
-      border-radius: 10px;
       -webkit-touch-callout: default;
     }
 
-    .qr-tip {
-      margin: 7px 0 2px;
+    .col-meta {
+      margin: 7px 0 8px;
       font-size: 11.5px;
-      font-weight: 600;
-      color: #3A7D56;
-    }
-
-    .wx-divider {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin: 12px 0 10px;
-      font-size: 11.5px;
-      color: var(--soft);
-    }
-
-    .wx-divider::before,
-    .wx-divider::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: #DCEFE3;
-    }
-
-    .wx-id-row {
-      margin: 0 0 12px;
+      font-weight: 700;
+      color: #2B3B32;
+      min-height: 20px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      padding: 8px 16px;
-      border-radius: 12px;
+      gap: 4px;
+      cursor: pointer;
+    }
+
+    .col-meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #0E2B1B;
       background: #FFFFFF;
-      border: 1px solid #DCEFE3;
-      cursor: pointer;
+      border: 1px solid #D5EBDF;
+      padding: 1px 6px;
+      border-radius: 6px;
     }
 
-    .wx-id {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 23px;
-      font-weight: 800;
-      letter-spacing: 0.8px;
-      color: #12241A;
-      user-select: all;
-      -webkit-user-select: all;
-    }
-
-    .tap-tag {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--wechat-dark);
-      background: var(--wechat-soft);
-      padding: 3px 8px;
-      border-radius: 999px;
-    }
-
-    .btn-primary {
+    .col-btn {
       width: 100%;
+      margin-top: auto;
       border: none;
-      border-radius: 14px;
-      padding: 13px 16px;
-      background: linear-gradient(135deg, #09C864, #06AD56);
+      border-radius: 11px;
+      padding: 9px 6px;
       color: #FFFFFF;
-      font-size: 15.5px;
+      font-size: 12px;
       font-weight: 800;
+      line-height: 1.25;
       cursor: pointer;
+      text-decoration: none;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 2px;
-      text-decoration: none;
-      box-shadow: 0 10px 22px rgba(7, 193, 96, 0.28);
-      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      gap: 1px;
+      transition: transform 0.12s ease;
     }
 
-    .btn-primary.wa-btn {
+    .col-btn:active {
+      transform: scale(0.975);
+    }
+
+    .col-btn.wx-btn {
+      background: linear-gradient(135deg, #09C864, #06AD56);
+      box-shadow: 0 7px 16px rgba(7, 193, 96, 0.24);
+    }
+
+    .col-btn.wa-btn {
       background: linear-gradient(135deg, #25D366, #128C7E);
-      box-shadow: 0 10px 22px rgba(18, 140, 126, 0.26);
+      box-shadow: 0 7px 16px rgba(18, 140, 126, 0.24);
     }
 
-    .btn-primary:active {
-      transform: scale(0.985);
-    }
-
-    .btn-primary .btn-sub {
-      font-size: 11.5px;
+    .col-btn small {
+      font-size: 10px;
       font-weight: 500;
-      opacity: 0.94;
+      opacity: 0.92;
     }
 
-    .btn-row {
+    .zoom-hint {
+      margin: 9px 0 0;
+      text-align: center;
+      font-size: 11px;
+      color: var(--soft);
+    }
+
+    .quick-bar {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 8px;
@@ -387,47 +344,28 @@
     }
 
     .btn-secondary {
-      border: 1px solid #D7E6DC;
-      background: #FFFFFF;
-      color: #274233;
-      border-radius: 12px;
-      padding: 10px 8px;
-      font-size: 12.5px;
+      border: 1px solid #DFD6CA;
+      background: #FAF7F2;
+      color: #362F2A;
+      border-radius: 11px;
+      padding: 9px 8px;
+      font-size: 12px;
       font-weight: 700;
       cursor: pointer;
     }
 
     .btn-secondary:active {
-      background: #F1F8F3;
-    }
-
-    .alt-switch {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px solid #E5F2EA;
-      font-size: 12px;
-      color: #5A6B61;
-    }
-
-    .alt-link {
-      border: none;
-      background: none;
-      padding: 0;
-      color: #0E7C6B;
-      font-size: 12.5px;
-      font-weight: 800;
-      cursor: pointer;
-      text-decoration: underline;
+      background: #F0E8DC;
     }
 
     .status-banner {
       display: none;
-      margin-top: 12px;
-      padding: 11px 12px;
+      margin-top: 11px;
+      padding: 10px 12px;
       border-radius: 12px;
       background: #1B2A22;
       color: #F4FFF8;
-      font-size: 12.5px;
+      font-size: 12px;
       line-height: 1.5;
       text-align: left;
     }
@@ -447,16 +385,16 @@
     }
 
     .steps-card {
-      margin-top: 14px;
+      margin-top: 12px;
       background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 16px 18px;
+      padding: 14px 16px;
     }
 
     .steps-title {
-      margin: 0 0 12px;
-      font-size: 13.5px;
+      margin: 0 0 10px;
+      font-size: 13px;
       font-weight: 800;
       color: var(--text);
       display: flex;
@@ -465,7 +403,7 @@
     }
 
     .steps-title span {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 600;
       color: var(--soft);
     }
@@ -473,9 +411,9 @@
     .step {
       display: flex;
       align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 10px;
-      font-size: 13px;
+      gap: 9px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
       color: #3D352F;
     }
 
@@ -484,12 +422,12 @@
     }
 
     .step-num {
-      width: 22px;
-      height: 22px;
+      width: 20px;
+      height: 20px;
       border-radius: 50%;
       background: var(--rose-soft);
       color: var(--rose);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 800;
       display: inline-flex;
       align-items: center;
@@ -505,17 +443,76 @@
     }
 
     .footer {
-      margin-top: 18px;
+      margin-top: 16px;
       text-align: center;
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--soft);
       line-height: 1.6;
+    }
+
+    /* Fullscreen QR Lightbox for easy mobile zoom/save */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 14, 13, 0.82);
+      z-index: 120;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      width: 100%;
+      max-width: 340px;
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .lightbox-title {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .lightbox-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      -webkit-touch-callout: default;
+    }
+
+    .lightbox-tip {
+      margin: 10px 0 12px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .lightbox-close {
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      padding: 10px;
+      background: #F1ECE6;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
     }
 
     .toast {
       position: fixed;
       left: 50%;
-      bottom: 26px;
+      bottom: 24px;
       transform: translateX(-50%) translateY(16px);
       background: rgba(24, 24, 24, 0.92);
       color: #FFFFFF;
@@ -526,7 +523,7 @@
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.2s ease, transform 0.2s ease;
-      z-index: 99;
+      z-index: 140;
       white-space: nowrap;
       max-width: 92vw;
       overflow: hidden;
@@ -551,10 +548,10 @@
     <section class="card">
       <div class="profile">
         <div class="avatar-ring">
-          <img class="avatar" src="./avatar.jpg" alt="Moon / Candy" width="82" height="82" />
+          <img class="avatar" src="./avatar.jpg" alt="Candy" width="78" height="78" />
         </div>
-        <h1 class="name">Moon / Candy · 代谢重启顾问</h1>
-        <p class="subtitle">1-on-1 Metabolic Glow-Up Guide · WeChat &amp; WhatsApp</p>
+        <h1 class="name">Candy</h1>
+        <p class="subtitle">代谢重启一对一私域顾问 · 1-on-1 Metabolic Glow-Up</p>
       </div>
 
       <div class="hook-box">
@@ -577,75 +574,47 @@
         </div>
       </div>
 
-      <div class="channel-tabs" role="tablist" aria-label="联系方式切换">
-        <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="wx">💬 微信 WeChat</button>
-        <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="wa">📞 WhatsApp 直连</button>
-      </div>
-
-      <!-- 微信通道 -->
-      <div class="channel-panel active" id="panel-wx" role="tabpanel">
-        <div class="wx-panel">
-          <div class="wx-label">官方微信私域通道 · WeChat QR &amp; ID</div>
-
-          <div class="qr-card">
+      <!-- 并排双二维码 -->
+      <div class="dual-grid">
+        <div class="qr-col wx-col">
+          <div class="col-badge">💬 微信 WeChat</div>
+          <div class="qr-frame" data-zoom-src="./qr.png" data-zoom-title="微信扫一扫添加 Candy">
             <img class="qr-img" src="./qr.png" alt="微信二维码 ran91520" width="640" height="684" />
-            <div class="qr-tip">长按保存 / 截图相册 · 微信扫一扫直接添加</div>
           </div>
-
-          <div class="wx-divider">或一键复制微信号搜索添加</div>
-
-          <div class="wx-id-row" id="copyIdBox" role="button" tabindex="0" aria-label="复制微信号 ran91520">
-            <span class="wx-id" id="wechatIdText">ran91520</span>
-            <span class="tap-tag">点击复制</span>
+          <div class="col-meta" id="copyIdBox" title="点击复制微信号">
+            <span>ID:</span><code>ran91520</code>
           </div>
-
-          <button class="btn-primary" id="copyAndOpenBtn" type="button">
-            <span>一键复制微信号并打开微信</span>
-            <span class="btn-sub">Copy WeChat ID &amp; Open WeChat</span>
+          <button class="col-btn wx-btn" id="copyAndOpenBtn" type="button">
+            <span>复制微信号并打开</span>
+            <small>Copy &amp; Open WeChat</small>
           </button>
+        </div>
 
-          <div class="btn-row">
-            <button class="btn-secondary" id="copyOnlyBtn" type="button">仅复制微信号</button>
-            <button class="btn-secondary" id="copyKeywordBtn" type="button">复制暗号「逆袭」</button>
+        <div class="qr-col wa-col">
+          <div class="col-badge">📞 WhatsApp</div>
+          <div class="qr-frame" data-zoom-src="./wa_qr.png" data-zoom-title="WhatsApp 扫一扫直连 Candy">
+            <img class="qr-img" src="./wa_qr.png" alt="WhatsApp Business 二维码 Candy" width="640" height="561" />
           </div>
-
-          <div class="status-banner" id="statusBanner" aria-live="polite">
-            <strong>✓ 已复制微信号 ran91520！</strong><br />
-            若应用内浏览器未自动跳进微信，请手动切回微信 → 点右上角「+」→「添加朋友」→ 粘贴搜索，通过后发送 <strong id="statusKeyword">「逆袭」</strong> 即可优先领取秘诀。
+          <div class="col-meta" id="copyWaMeta" title="点击复制 WhatsApp 链接">
+            <span>Business 官方直连</span>
           </div>
-
-          <div class="alt-switch">
-            更习惯用 WhatsApp？
-            <button class="alt-link" type="button" data-switch="wa">切换 WhatsApp 扫码 / 一键直连 →</button>
-          </div>
+          <a class="col-btn wa-btn" id="waDirectBtn" href="https://wa.me/message/KKQZNKXQZUUQE1?src=qr" target="_blank" rel="noopener noreferrer">
+            <span>一键直连聊天</span>
+            <small>Chat on WhatsApp</small>
+          </a>
         </div>
       </div>
 
-      <!-- WhatsApp 通道 -->
-      <div class="channel-panel" id="panel-wa" role="tabpanel">
-        <div class="wa-panel">
-          <div class="wa-label">WhatsApp Business 官方直连通道</div>
+      <p class="zoom-hint">点击任意二维码可放大保存 / 截图扫码</p>
 
-          <div class="qr-card">
-            <img class="qr-img" src="./wa_qr.png" alt="WhatsApp Business 二维码 Candy" width="640" height="552" />
-            <div class="qr-tip">手机可直接点下方按钮直连 · 电脑可扫码聊天</div>
-          </div>
+      <div class="quick-bar">
+        <button class="btn-secondary" id="copyOnlyBtn" type="button">仅复制微信号 ran91520</button>
+        <button class="btn-secondary" id="copyKeywordBtn" type="button">复制暗号「逆袭」</button>
+      </div>
 
-          <a class="btn-primary wa-btn" id="waDirectBtn" href="https://wa.me/message/KKQZNKXQZUUQE1?src=qr" target="_blank" rel="noopener noreferrer">
-            <span>一键打开 WhatsApp 直接咨询</span>
-            <span class="btn-sub">Tap to Chat on WhatsApp Business</span>
-          </a>
-
-          <div class="btn-row">
-            <button class="btn-secondary" id="copyWaLinkBtn" type="button">复制 WhatsApp 链接</button>
-            <button class="btn-secondary" id="copyKeywordWaBtn" type="button">复制暗号「逆袭」</button>
-          </div>
-
-          <div class="alt-switch">
-            更习惯用微信联系？
-            <button class="alt-link" type="button" data-switch="wx">切回微信二维码 / 微信号 ran91520 →</button>
-          </div>
-        </div>
+      <div class="status-banner" id="statusBanner" aria-live="polite">
+        <strong>✓ 已复制微信号 ran91520！</strong><br />
+        若应用内浏览器未自动跳进微信，请手动切回微信 → 点右上角「+」→「添加朋友」→ 粘贴搜索，通过后发送 <strong id="statusKeyword">「逆袭」</strong> 即可优先领取秘诀。
       </div>
     </section>
 
@@ -656,7 +625,7 @@
       </h2>
       <div class="step">
         <span class="step-num">1</span>
-        <div>选择你常用的 <em>微信</em> 或 <em>WhatsApp</em>：扫码、复制微信号 <em>ran91520</em>，或点按钮直连 WhatsApp。</div>
+        <div>选常用通道：扫/点左侧 <em>微信（ran91520）</em>，或扫/点右侧 <em>WhatsApp 一键直连</em>。</div>
       </div>
       <div class="step">
         <span class="step-num">2</span>
@@ -670,9 +639,18 @@
 
     <footer class="footer">
       提示：如在 TikTok / IG / Facebook 内置浏览器无法直接唤起 App，<br />
-      可长按保存二维码截图，或复制微信号 <strong>ran91520</strong> 手动添加。
+      可点击上方二维码放大长按保存，或复制微信号 <strong>ran91520</strong> 手动添加。
     </footer>
   </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="二维码放大预览">
+    <div class="lightbox-inner">
+      <h3 class="lightbox-title" id="lightboxTitle">扫一扫添加</h3>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="放大二维码" />
+      <p class="lightbox-tip">长按图片保存或截屏，打开对应 App 扫一扫</p>
+      <button class="lightbox-close" id="lightboxClose" type="button">关闭预览</button>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -682,7 +660,6 @@
       var WA_URL = "https://wa.me/message/KKQZNKXQZUUQE1?src=qr";
       var params = new URLSearchParams(window.location.search);
       var src = (params.get("src") || params.get("utm_source") || "").toLowerCase().trim();
-      var initTab = (params.get("tab") || params.get("ch") || "").toLowerCase().trim();
 
       var sourceMap = {
         tt: { label: "来自 TikTok 的姐妹你好 · 正在线回复", tag: "TikTok" },
@@ -705,38 +682,8 @@
         if (badgeEl) badgeEl.textContent = matched.label;
         var kwBtn = document.getElementById("copyKeywordBtn");
         if (kwBtn) kwBtn.textContent = "复制暗号「" + keywordText + "」";
-        var kwWaBtn = document.getElementById("copyKeywordWaBtn");
-        if (kwWaBtn) kwWaBtn.textContent = "复制暗号「" + keywordText + "」";
         var statusKw = document.getElementById("statusKeyword");
         if (statusKw) statusKw.textContent = "「" + keywordText + "」";
-      }
-
-      function switchTab(tab) {
-        var target = tab === "wa" ? "wa" : "wx";
-        document.querySelectorAll(".tab-btn").forEach(function (btn) {
-          var active = btn.getAttribute("data-tab") === target;
-          btn.classList.toggle("active", active);
-          btn.setAttribute("aria-selected", active ? "true" : "false");
-        });
-        document.querySelectorAll(".channel-panel").forEach(function (panel) {
-          panel.classList.toggle("active", panel.id === ("panel-" + target));
-        });
-      }
-
-      document.querySelectorAll(".tab-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          switchTab(btn.getAttribute("data-tab"));
-        });
-      });
-
-      document.querySelectorAll("[data-switch]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          switchTab(btn.getAttribute("data-switch"));
-        });
-      });
-
-      if (initTab === "wa" || initTab === "whatsapp") {
-        switchTab("wa");
       }
 
       var toastTimer = null;
@@ -808,19 +755,38 @@
       document.getElementById("copyOnlyBtn").addEventListener("click", handleCopyIdOnly);
       document.getElementById("copyIdBox").addEventListener("click", handleCopyIdOnly);
 
-      function handleCopyKeyword() {
-        copyText(keywordText).then(function () {
-          showToast("已复制暗号：" + keywordText);
-        });
-      }
-
-      document.getElementById("copyKeywordBtn").addEventListener("click", handleCopyKeyword);
-      document.getElementById("copyKeywordWaBtn").addEventListener("click", handleCopyKeyword);
-
-      document.getElementById("copyWaLinkBtn").addEventListener("click", function () {
+      document.getElementById("copyWaMeta").addEventListener("click", function () {
         copyText(WA_URL).then(function () {
           showToast("已复制 WhatsApp 直连链接");
         });
+      });
+
+      document.getElementById("copyKeywordBtn").addEventListener("click", function () {
+        copyText(keywordText).then(function () {
+          showToast("已复制暗号：" + keywordText);
+        });
+      });
+
+      // QR Lightbox zoom
+      var lightbox = document.getElementById("lightbox");
+      var lightboxImg = document.getElementById("lightboxImg");
+      var lightboxTitle = document.getElementById("lightboxTitle");
+
+      document.querySelectorAll("[data-zoom-src]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          lightboxImg.src = el.getAttribute("data-zoom-src");
+          lightboxTitle.textContent = el.getAttribute("data-zoom-title") || "扫一扫添加";
+          lightbox.classList.add("open");
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+      }
+
+      document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", function (e) {
+        if (e.target === lightbox) closeLightbox();
       });
     })();
   </script>
