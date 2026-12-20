@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Moon · 代谢重启一对一私域顾问 | Metabolic Glow-Up</title>
+  <meta name="description" content="少吃还是卡在原地？坚持不了运动又想变轻？添加微信一对一领取同款代谢重启秘诀。Add WeChat for your 1-on-1 Metabolic Glow-Up guide." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Moon · 代谢重启一对一私域顾问" />
+  <meta property="og:description" content="一键复制微信号添加，发送暗号「逆袭 / GLOW」领取专属秘诀。" />
+  <meta property="og:image" content="https://candy-0987.github.io/glow/avatar.jpg" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --bg-accent: #F3ECE2;
+      --card: #FFFFFF;
+      --border: #EDE4D8;
+      --text: #1F1B18;
+      --muted: #6E655E;
+      --soft: #968B82;
+      --rose: #C2594A;
+      --rose-soft: #FDF2F0;
+      --wechat: #07C160;
+      --wechat-dark: #06AD56;
+      --wechat-soft: #EDFBF3;
+      --radius: 22px;
+      --shadow: 0 18px 44px rgba(40, 28, 18, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top center, #FFFDF9 0%, var(--bg) 55%, var(--bg-accent) 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+      min-height: 100vh;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 440px;
+      margin: 0 auto;
+      padding: 20px 16px 36px;
+    }
+
+    .top-pill {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #4A4039;
+      box-shadow: 0 4px 14px rgba(31, 27, 24, 0.04);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--wechat);
+      box-shadow: 0 0 0 4px rgba(7, 193, 96, 0.16);
+      flex-shrink: 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 20px 22px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, #E29578, #C2594A, #07C160);
+    }
+
+    .profile {
+      text-align: center;
+    }
+
+    .avatar-ring {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 12px;
+      padding: 3px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #E6B99B, #C2594A);
+      box-shadow: 0 10px 24px rgba(194, 89, 74, 0.18);
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      border: 2px solid #FFF;
+      background: #F4EDE4;
+    }
+
+    .name {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .hook-box {
+      margin: 18px 0 16px;
+      padding: 14px 15px;
+      border-radius: 16px;
+      background: var(--rose-soft);
+      border: 1px solid #F6DCD7;
+      text-align: center;
+    }
+
+    .hook-zh {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: #8D2B1F;
+      line-height: 1.4;
+    }
+
+    .hook-en {
+      margin: 5px 0 0;
+      font-size: 12.5px;
+      color: #9A5B52;
+      line-height: 1.4;
+    }
+
+    .points {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .point {
+      background: #FAF7F3;
+      border: 1px solid #F0E8DE;
+      border-radius: 13px;
+      padding: 10px 6px;
+      text-align: center;
+    }
+
+    .point strong {
+      display: block;
+      font-size: 12.5px;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .point span {
+      display: block;
+      margin-top: 2px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .wx-panel {
+      background: #F8FCF9;
+      border: 1.5px dashed #A7E3C1;
+      border-radius: 18px;
+      padding: 16px 14px 14px;
+      text-align: center;
+    }
+
+    .wx-label {
+      font-size: 12px;
+      color: #3A7D56;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    .wx-id-row {
+      margin: 8px 0 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid #DCEFE3;
+      cursor: pointer;
+    }
+
+    .wx-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: #12241A;
+      user-select: all;
+      -webkit-user-select: all;
+    }
+
+    .tap-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--wechat-dark);
+      background: var(--wechat-soft);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .btn-primary {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 14px 16px;
+      background: linear-gradient(135deg, #09C864, #06AD56);
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      box-shadow: 0 10px 22px rgba(7, 193, 96, 0.28);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.985);
+      box-shadow: 0 6px 14px rgba(7, 193, 96, 0.22);
+    }
+
+    .btn-primary .btn-sub {
+      font-size: 11.5px;
+      font-weight: 500;
+      opacity: 0.92;
+    }
+
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .btn-secondary {
+      border: 1px solid #D7E6DC;
+      background: #FFFFFF;
+      color: #274233;
+      border-radius: 12px;
+      padding: 10px 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-secondary:active {
+      background: #F1F8F3;
+    }
+
+    .status-banner {
+      display: none;
+      margin-top: 12px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: #1B2A22;
+      color: #F4FFF8;
+      font-size: 12.5px;
+      line-height: 1.5;
+      text-align: left;
+    }
+
+    .status-banner.show {
+      display: block;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .status-banner strong {
+      color: #6CF0A6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .steps-card {
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px 18px;
+    }
+
+    .steps-title {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .steps-title span {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--soft);
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 13px;
+      color: #3D352F;
+    }
+
+    .step:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--rose-soft);
+      color: var(--rose);
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step em {
+      font-style: normal;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .footer {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--soft);
+      line-height: 1.6;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(24, 24, 24, 0.92);
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 99;
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="top-pill">
+      <div class="pill">
+        <span class="dot"></span>
+        <span id="sourceBadge">正在线回复 · 1对1代谢重启私域通道</span>
+      </div>
+    </div>
+
+    <section class="card">
+      <div class="profile">
+        <div class="avatar-ring">
+          <img class="avatar" src="./avatar.jpg" alt="Moon" width="86" height="86" />
+        </div>
+        <h1 class="name">Moon · 代谢重启顾问</h1>
+        <p class="subtitle">1-on-1 Metabolic Glow-Up Guide</p>
+      </div>
+
+      <div class="hook-box">
+        <p class="hook-zh">少吃还是卡在原地？坚持不了运动又想变轻？</p>
+        <p class="hook-en">Eating light with zero change? Reboot your inner metabolic switch effortlessly.</p>
+      </div>
+
+      <div class="points">
+        <div class="point">
+          <strong>告别硬熬</strong>
+          <span>不靠瞎饿肚子</span>
+        </div>
+        <div class="point">
+          <strong>省力好坚持</strong>
+          <span>不靠折腾流汗</span>
+        </div>
+        <div class="point">
+          <strong>1对1定制</strong>
+          <span>唤醒代谢开关</span>
+        </div>
+      </div>
+
+      <div class="wx-panel">
+        <div class="wx-label">官方微信私域通道 · WeChat ID</div>
+        <div class="wx-id-row" id="copyIdBox" role="button" tabindex="0" aria-label="复制微信号 ran91520">
+          <span class="wx-id" id="wechatIdText">ran91520</span>
+          <span class="tap-tag">点击复制</span>
+        </div>
+
+        <button class="btn-primary" id="copyAndOpenBtn" type="button">
+          <span>一键复制微信号并打开微信</span>
+          <span class="btn-sub">Copy WeChat ID &amp; Open WeChat</span>
+        </button>
+
+        <div class="btn-row">
+          <button class="btn-secondary" id="copyOnlyBtn" type="button">仅复制微信号</button>
+          <button class="btn-secondary" id="copyKeywordBtn" type="button">复制暗号「逆袭」</button>
+        </div>
+
+        <div class="status-banner" id="statusBanner" aria-live="polite">
+          <strong>✓ 已复制微信号 ran91520！</strong><br />
+          若应用内浏览器未自动跳进微信，请手动切回微信 → 点右上角「+」→「添加朋友」→ 粘贴搜索，通过后发送 <strong id="statusKeyword">「逆袭」</strong> 即可优先领取秘诀。
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-card">
+      <h2 class="steps-title">
+        3 步快速领取同款秘诀
+        <span>How to Connect</span>
+      </h2>
+      <div class="step">
+        <span class="step-num">1</span>
+        <div>点击上方绿色按钮，自动复制微信号 <em>ran91520</em>。</div>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <div>打开微信，点右上角「+」→「添加朋友」，粘贴微信号搜索添加。</div>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <div>通过后直接发暗号 <em id="stepKeyword">「逆袭」或「GLOW」</em>，优先发你完整方案与学员真实反馈。</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      提示：如在 TikTok / IG / Facebook 内置浏览器无法直接唤起微信，<br />
+      复制微信号 <strong>ran91520</strong> 后手动打开微信粘贴添加即可。
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var WECHAT_ID = "ran91520";
+      var params = new URLSearchParams(window.location.search);
+      var src = (params.get("src") || params.get("utm_source") || "").toLowerCase().trim();
+
+      var sourceMap = {
+        tt: { label: "来自 TikTok 的姐妹你好 · 正在线回复", tag: "TikTok" },
+        tiktok: { label: "来自 TikTok 的姐妹你好 · 正在线回复", tag: "TikTok" },
+        ig: { label: "来自 Instagram 的姐妹你好 · 正在线回复", tag: "IG" },
+        instagram: { label: "来自 Instagram 的姐妹你好 · 正在线回复", tag: "IG" },
+        fb: { label: "来自 Facebook 的朋友你好 · 正在线回复", tag: "FB" },
+        facebook: { label: "来自 Facebook 的朋友你好 · 正在线回复", tag: "FB" },
+        yt: { label: "来自 YouTube 的朋友你好 · 正在线回复", tag: "YouTube" },
+        youtube: { label: "来自 YouTube 的朋友你好 · 正在线回复", tag: "YouTube" },
+        th: { label: "来自 Threads 的姐妹你好 · 正在线回复", tag: "Threads" },
+        threads: { label: "来自 Threads 的姐妹你好 · 正在线回复", tag: "Threads" }
+      };
+
+      var matched = sourceMap[src];
+      var keywordText = matched ? ("逆袭（" + matched.tag + "）") : "逆袭";
+
+      if (matched) {
+        var badgeEl = document.getElementById("sourceBadge");
+        if (badgeEl) badgeEl.textContent = matched.label;
+        var kwBtn = document.getElementById("copyKeywordBtn");
+        if (kwBtn) kwBtn.textContent = "复制暗号「" + keywordText + "」";
+        var statusKw = document.getElementById("statusKeyword");
+        if (statusKw) statusKw.textContent = "「" + keywordText + "」";
+      }
+
+      var toastTimer = null;
+      function showToast(msg) {
+        var el = document.getElementById("toast");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.remove("show");
+        }, 2600);
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "-9999px";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = false;
+        try {
+          ok = document.execCommand("copy");
+        } catch (e) {
+          ok = false;
+        }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).then(function () {
+            return true;
+          }).catch(function () {
+            return fallbackCopy(text);
+          });
+        }
+        return Promise.resolve(fallbackCopy(text));
+      }
+
+      function showStatus() {
+        var banner = document.getElementById("statusBanner");
+        if (banner) banner.classList.add("show");
+      }
+
+      document.getElementById("copyAndOpenBtn").addEventListener("click", function () {
+        copyText(WECHAT_ID).then(function () {
+          showStatus();
+          showToast("已复制微信号 " + WECHAT_ID + "，正在打开微信...");
+          setTimeout(function () {
+            window.location.href = "weixin://";
+          }, 350);
+        });
+      });
+
+      function handleCopyIdOnly() {
+        copyText(WECHAT_ID).then(function () {
+          showStatus();
+          showToast("已复制微信号：" + WECHAT_ID);
+        });
+      }
+
+      document.getElementById("copyOnlyBtn").addEventListener("click", handleCopyIdOnly);
+      document.getElementById("copyIdBox").addEventListener("click", handleCopyIdOnly);
+
+      document.getElementById("copyKeywordBtn").addEventListener("click", function () {
+        copyText(keywordText).then(function () {
+          showToast("已复制暗号：" + keywordText);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
