@@ -198,6 +198,49 @@
       text-align: center;
     }
 
+    .qr-card {
+      margin: 10px auto 12px;
+      width: 228px;
+      max-width: 100%;
+      background: #FFFFFF;
+      border: 1px solid #DCEFE3;
+      border-radius: 16px;
+      padding: 10px;
+      box-shadow: 0 8px 20px rgba(7, 193, 96, 0.08);
+    }
+
+    .qr-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+      -webkit-touch-callout: default;
+    }
+
+    .qr-tip {
+      margin: 7px 0 2px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #3A7D56;
+    }
+
+    .wx-divider {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 12px 0 10px;
+      font-size: 11.5px;
+      color: var(--soft);
+    }
+
+    .wx-divider::before,
+    .wx-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #DCEFE3;
+    }
+
     .wx-label {
       font-size: 12px;
       color: #3A7D56;
@@ -448,7 +491,15 @@
       </div>
 
       <div class="wx-panel">
-        <div class="wx-label">官方微信私域通道 · WeChat ID</div>
+        <div class="wx-label">官方微信私域通道 · WeChat QR &amp; ID</div>
+
+        <div class="qr-card">
+          <img class="qr-img" src="./qr.png" alt="微信二维码 ran91520" width="640" height="684" />
+          <div class="qr-tip">长按保存 / 截图相册 · 微信扫一扫直接添加</div>
+        </div>
+
+        <div class="wx-divider">或一键复制微信号搜索添加</div>
+
         <div class="wx-id-row" id="copyIdBox" role="button" tabindex="0" aria-label="复制微信号 ran91520">
           <span class="wx-id" id="wechatIdText">ran91520</span>
           <span class="tap-tag">点击复制</span>
@@ -478,7 +529,7 @@
       </h2>
       <div class="step">
         <span class="step-num">1</span>
-        <div>点击上方绿色按钮，自动复制微信号 <em>ran91520</em>。</div>
+        <div>直接<strong>长按保存 / 截图上方二维码</strong>用微信扫一扫，或点击绿色按钮自动复制微信号 <em>ran91520</em>。</div>
       </div>
       <div class="step">
         <span class="step-num">2</span>
