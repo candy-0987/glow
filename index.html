@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="format-detection" content="telephone=no" />
-  <title>Moon · 代谢重启一对一私域顾问 | Metabolic Glow-Up</title>
-  <meta name="description" content="少吃还是卡在原地？坚持不了运动又想变轻？添加微信一对一领取同款代谢重启秘诀。Add WeChat for your 1-on-1 Metabolic Glow-Up guide." />
+  <title>Moon / Candy · 代谢重启一对一私域顾问 | WeChat &amp; WhatsApp</title>
+  <meta name="description" content="少吃还是卡在原地？坚持不了运动又想变轻？添加微信或 WhatsApp 一对一领取同款代谢重启秘诀。Connect via WeChat or WhatsApp for your 1-on-1 Metabolic Glow-Up guide." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Moon · 代谢重启一对一私域顾问" />
-  <meta property="og:description" content="一键复制微信号添加，发送暗号「逆袭 / GLOW」领取专属秘诀。" />
+  <meta property="og:title" content="Moon / Candy · 代谢重启一对一私域顾问" />
+  <meta property="og:description" content="支持微信扫码/复制与 WhatsApp 一键直连，发送暗号「逆袭 / GLOW」领取专属秘诀。" />
   <meta property="og:image" content="https://candy-0987.github.io/glow/avatar.jpg" />
   <meta name="theme-color" content="#FAF7F2" />
   <style>
@@ -25,6 +25,9 @@
       --wechat: #07C160;
       --wechat-dark: #06AD56;
       --wechat-soft: #EDFBF3;
+      --wa: #25D366;
+      --wa-dark: #128C7E;
+      --wa-soft: #EAF9F0;
       --radius: 22px;
       --shadow: 0 18px 44px rgba(40, 28, 18, 0.07);
     }
@@ -95,7 +98,7 @@
       position: absolute;
       inset: 0 0 auto 0;
       height: 4px;
-      background: linear-gradient(90deg, #E29578, #C2594A, #07C160);
+      background: linear-gradient(90deg, #E29578, #C2594A, #07C160, #128C7E);
     }
 
     .profile {
@@ -103,9 +106,9 @@
     }
 
     .avatar-ring {
-      width: 92px;
-      height: 92px;
-      margin: 0 auto 12px;
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 10px;
       padding: 3px;
       border-radius: 50%;
       background: linear-gradient(135deg, #E6B99B, #C2594A);
@@ -138,8 +141,8 @@
     }
 
     .hook-box {
-      margin: 18px 0 16px;
-      padding: 14px 15px;
+      margin: 16px 0 14px;
+      padding: 13px 14px;
       border-radius: 16px;
       background: var(--rose-soft);
       border: 1px solid #F6DCD7;
@@ -148,15 +151,15 @@
 
     .hook-zh {
       margin: 0;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 800;
       color: #8D2B1F;
       line-height: 1.4;
     }
 
     .hook-en {
-      margin: 5px 0 0;
-      font-size: 12.5px;
+      margin: 4px 0 0;
+      font-size: 12px;
       color: #9A5B52;
       line-height: 1.4;
     }
@@ -165,14 +168,14 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .point {
       background: #FAF7F3;
       border: 1px solid #F0E8DE;
       border-radius: 13px;
-      padding: 10px 6px;
+      padding: 9px 6px;
       text-align: center;
     }
 
@@ -190,17 +193,85 @@
       color: var(--muted);
     }
 
+    .channel-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 14px;
+      background: #F4EFE8;
+      border: 1px solid #EAE0D4;
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      border: none;
+      border-radius: 10px;
+      padding: 10px 8px;
+      background: transparent;
+      color: #675E57;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .tab-btn.active {
+      background: #FFFFFF;
+      color: var(--text);
+      box-shadow: 0 4px 12px rgba(31, 27, 24, 0.08);
+    }
+
+    .tab-btn.active[data-tab="wx"] {
+      color: #069A4D;
+    }
+
+    .tab-btn.active[data-tab="wa"] {
+      color: #0E7C6B;
+    }
+
+    .channel-panel {
+      display: none;
+    }
+
+    .channel-panel.active {
+      display: block;
+      animation: fadeIn 0.2s ease;
+    }
+
     .wx-panel {
       background: #F8FCF9;
       border: 1.5px dashed #A7E3C1;
       border-radius: 18px;
-      padding: 16px 14px 14px;
+      padding: 15px 14px 14px;
       text-align: center;
+    }
+
+    .wa-panel {
+      background: #F5FBF8;
+      border: 1.5px dashed #9BD9C7;
+      border-radius: 18px;
+      padding: 15px 14px 14px;
+      text-align: center;
+    }
+
+    .wx-label {
+      font-size: 12px;
+      color: #3A7D56;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .wa-label {
+      font-size: 12px;
+      color: #0F7665;
+      font-weight: 700;
+      letter-spacing: 0.4px;
     }
 
     .qr-card {
       margin: 10px auto 12px;
-      width: 228px;
+      width: 232px;
       max-width: 100%;
       background: #FFFFFF;
       border: 1px solid #DCEFE3;
@@ -241,16 +312,8 @@
       background: #DCEFE3;
     }
 
-    .wx-label {
-      font-size: 12px;
-      color: #3A7D56;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      text-transform: uppercase;
-    }
-
     .wx-id-row {
-      margin: 8px 0 14px;
+      margin: 0 0 12px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -264,7 +327,7 @@
 
     .wx-id {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-      font-size: 24px;
+      font-size: 23px;
       font-weight: 800;
       letter-spacing: 0.8px;
       color: #12241A;
@@ -285,10 +348,10 @@
       width: 100%;
       border: none;
       border-radius: 14px;
-      padding: 14px 16px;
+      padding: 13px 16px;
       background: linear-gradient(135deg, #09C864, #06AD56);
       color: #FFFFFF;
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 800;
       cursor: pointer;
       display: flex;
@@ -296,19 +359,24 @@
       align-items: center;
       justify-content: center;
       gap: 2px;
+      text-decoration: none;
       box-shadow: 0 10px 22px rgba(7, 193, 96, 0.28);
       transition: transform 0.12s ease, box-shadow 0.12s ease;
     }
 
+    .btn-primary.wa-btn {
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      box-shadow: 0 10px 22px rgba(18, 140, 126, 0.26);
+    }
+
     .btn-primary:active {
       transform: scale(0.985);
-      box-shadow: 0 6px 14px rgba(7, 193, 96, 0.22);
     }
 
     .btn-primary .btn-sub {
       font-size: 11.5px;
       font-weight: 500;
-      opacity: 0.92;
+      opacity: 0.94;
     }
 
     .btn-row {
@@ -331,6 +399,25 @@
 
     .btn-secondary:active {
       background: #F1F8F3;
+    }
+
+    .alt-switch {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid #E5F2EA;
+      font-size: 12px;
+      color: #5A6B61;
+    }
+
+    .alt-link {
+      border: none;
+      background: none;
+      padding: 0;
+      color: #0E7C6B;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: underline;
     }
 
     .status-banner {
@@ -457,17 +544,17 @@
     <div class="top-pill">
       <div class="pill">
         <span class="dot"></span>
-        <span id="sourceBadge">正在线回复 · 1对1代谢重启私域通道</span>
+        <span id="sourceBadge">正在线回复 · 微信 / WhatsApp 双通道私域</span>
       </div>
     </div>
 
     <section class="card">
       <div class="profile">
         <div class="avatar-ring">
-          <img class="avatar" src="./avatar.jpg" alt="Moon" width="86" height="86" />
+          <img class="avatar" src="./avatar.jpg" alt="Moon / Candy" width="82" height="82" />
         </div>
-        <h1 class="name">Moon · 代谢重启顾问</h1>
-        <p class="subtitle">1-on-1 Metabolic Glow-Up Guide</p>
+        <h1 class="name">Moon / Candy · 代谢重启顾问</h1>
+        <p class="subtitle">1-on-1 Metabolic Glow-Up Guide · WeChat &amp; WhatsApp</p>
       </div>
 
       <div class="hook-box">
@@ -490,34 +577,74 @@
         </div>
       </div>
 
-      <div class="wx-panel">
-        <div class="wx-label">官方微信私域通道 · WeChat QR &amp; ID</div>
+      <div class="channel-tabs" role="tablist" aria-label="联系方式切换">
+        <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="wx">💬 微信 WeChat</button>
+        <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="wa">📞 WhatsApp 直连</button>
+      </div>
 
-        <div class="qr-card">
-          <img class="qr-img" src="./qr.png" alt="微信二维码 ran91520" width="640" height="684" />
-          <div class="qr-tip">长按保存 / 截图相册 · 微信扫一扫直接添加</div>
+      <!-- 微信通道 -->
+      <div class="channel-panel active" id="panel-wx" role="tabpanel">
+        <div class="wx-panel">
+          <div class="wx-label">官方微信私域通道 · WeChat QR &amp; ID</div>
+
+          <div class="qr-card">
+            <img class="qr-img" src="./qr.png" alt="微信二维码 ran91520" width="640" height="684" />
+            <div class="qr-tip">长按保存 / 截图相册 · 微信扫一扫直接添加</div>
+          </div>
+
+          <div class="wx-divider">或一键复制微信号搜索添加</div>
+
+          <div class="wx-id-row" id="copyIdBox" role="button" tabindex="0" aria-label="复制微信号 ran91520">
+            <span class="wx-id" id="wechatIdText">ran91520</span>
+            <span class="tap-tag">点击复制</span>
+          </div>
+
+          <button class="btn-primary" id="copyAndOpenBtn" type="button">
+            <span>一键复制微信号并打开微信</span>
+            <span class="btn-sub">Copy WeChat ID &amp; Open WeChat</span>
+          </button>
+
+          <div class="btn-row">
+            <button class="btn-secondary" id="copyOnlyBtn" type="button">仅复制微信号</button>
+            <button class="btn-secondary" id="copyKeywordBtn" type="button">复制暗号「逆袭」</button>
+          </div>
+
+          <div class="status-banner" id="statusBanner" aria-live="polite">
+            <strong>✓ 已复制微信号 ran91520！</strong><br />
+            若应用内浏览器未自动跳进微信，请手动切回微信 → 点右上角「+」→「添加朋友」→ 粘贴搜索，通过后发送 <strong id="statusKeyword">「逆袭」</strong> 即可优先领取秘诀。
+          </div>
+
+          <div class="alt-switch">
+            更习惯用 WhatsApp？
+            <button class="alt-link" type="button" data-switch="wa">切换 WhatsApp 扫码 / 一键直连 →</button>
+          </div>
         </div>
+      </div>
 
-        <div class="wx-divider">或一键复制微信号搜索添加</div>
+      <!-- WhatsApp 通道 -->
+      <div class="channel-panel" id="panel-wa" role="tabpanel">
+        <div class="wa-panel">
+          <div class="wa-label">WhatsApp Business 官方直连通道</div>
 
-        <div class="wx-id-row" id="copyIdBox" role="button" tabindex="0" aria-label="复制微信号 ran91520">
-          <span class="wx-id" id="wechatIdText">ran91520</span>
-          <span class="tap-tag">点击复制</span>
-        </div>
+          <div class="qr-card">
+            <img class="qr-img" src="./wa_qr.png" alt="WhatsApp Business 二维码 Candy" width="640" height="552" />
+            <div class="qr-tip">手机可直接点下方按钮直连 · 电脑可扫码聊天</div>
+          </div>
 
-        <button class="btn-primary" id="copyAndOpenBtn" type="button">
-          <span>一键复制微信号并打开微信</span>
-          <span class="btn-sub">Copy WeChat ID &amp; Open WeChat</span>
-        </button>
+          <a class="btn-primary wa-btn" id="waDirectBtn" href="https://wa.me/message/KKQZNKXQZUUQE1?src=qr" target="_blank" rel="noopener noreferrer">
+            <span>一键打开 WhatsApp 直接咨询</span>
+            <span class="btn-sub">Tap to Chat on WhatsApp Business</span>
+          </a>
 
-        <div class="btn-row">
-          <button class="btn-secondary" id="copyOnlyBtn" type="button">仅复制微信号</button>
-          <button class="btn-secondary" id="copyKeywordBtn" type="button">复制暗号「逆袭」</button>
-        </div>
+          <div class="btn-row">
+            <button class="btn-secondary" id="copyWaLinkBtn" type="button">复制 WhatsApp 链接</button>
+            <button class="btn-secondary" id="copyKeywordWaBtn" type="button">复制暗号「逆袭」</button>
+          </div>
 
-        <div class="status-banner" id="statusBanner" aria-live="polite">
-          <strong>✓ 已复制微信号 ran91520！</strong><br />
-          若应用内浏览器未自动跳进微信，请手动切回微信 → 点右上角「+」→「添加朋友」→ 粘贴搜索，通过后发送 <strong id="statusKeyword">「逆袭」</strong> 即可优先领取秘诀。
+          <div class="alt-switch">
+            更习惯用微信联系？
+            <button class="alt-link" type="button" data-switch="wx">切回微信二维码 / 微信号 ran91520 →</button>
+          </div>
         </div>
       </div>
     </section>
@@ -529,21 +656,21 @@
       </h2>
       <div class="step">
         <span class="step-num">1</span>
-        <div>直接<strong>长按保存 / 截图上方二维码</strong>用微信扫一扫，或点击绿色按钮自动复制微信号 <em>ran91520</em>。</div>
+        <div>选择你常用的 <em>微信</em> 或 <em>WhatsApp</em>：扫码、复制微信号 <em>ran91520</em>，或点按钮直连 WhatsApp。</div>
       </div>
       <div class="step">
         <span class="step-num">2</span>
-        <div>打开微信，点右上角「+」→「添加朋友」，粘贴微信号搜索添加。</div>
+        <div>进入聊天窗口后，直接发送暗号 <em id="stepKeyword">「逆袭」或「GLOW」</em>。</div>
       </div>
       <div class="step">
         <span class="step-num">3</span>
-        <div>通过后直接发暗号 <em id="stepKeyword">「逆袭」或「GLOW」</em>，优先发你完整方案与学员真实反馈。</div>
+        <div>收到后 1 对 1 发你完整代谢重启方案与学员真实反馈。</div>
       </div>
     </section>
 
     <footer class="footer">
-      提示：如在 TikTok / IG / Facebook 内置浏览器无法直接唤起微信，<br />
-      复制微信号 <strong>ran91520</strong> 后手动打开微信粘贴添加即可。
+      提示：如在 TikTok / IG / Facebook 内置浏览器无法直接唤起 App，<br />
+      可长按保存二维码截图，或复制微信号 <strong>ran91520</strong> 手动添加。
     </footer>
   </main>
 
@@ -552,8 +679,10 @@
   <script>
     (function () {
       var WECHAT_ID = "ran91520";
+      var WA_URL = "https://wa.me/message/KKQZNKXQZUUQE1?src=qr";
       var params = new URLSearchParams(window.location.search);
       var src = (params.get("src") || params.get("utm_source") || "").toLowerCase().trim();
+      var initTab = (params.get("tab") || params.get("ch") || "").toLowerCase().trim();
 
       var sourceMap = {
         tt: { label: "来自 TikTok 的姐妹你好 · 正在线回复", tag: "TikTok" },
@@ -576,8 +705,38 @@
         if (badgeEl) badgeEl.textContent = matched.label;
         var kwBtn = document.getElementById("copyKeywordBtn");
         if (kwBtn) kwBtn.textContent = "复制暗号「" + keywordText + "」";
+        var kwWaBtn = document.getElementById("copyKeywordWaBtn");
+        if (kwWaBtn) kwWaBtn.textContent = "复制暗号「" + keywordText + "」";
         var statusKw = document.getElementById("statusKeyword");
         if (statusKw) statusKw.textContent = "「" + keywordText + "」";
+      }
+
+      function switchTab(tab) {
+        var target = tab === "wa" ? "wa" : "wx";
+        document.querySelectorAll(".tab-btn").forEach(function (btn) {
+          var active = btn.getAttribute("data-tab") === target;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        document.querySelectorAll(".channel-panel").forEach(function (panel) {
+          panel.classList.toggle("active", panel.id === ("panel-" + target));
+        });
+      }
+
+      document.querySelectorAll(".tab-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          switchTab(btn.getAttribute("data-tab"));
+        });
+      });
+
+      document.querySelectorAll("[data-switch]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          switchTab(btn.getAttribute("data-switch"));
+        });
+      });
+
+      if (initTab === "wa" || initTab === "whatsapp") {
+        switchTab("wa");
       }
 
       var toastTimer = null;
@@ -649,9 +808,18 @@
       document.getElementById("copyOnlyBtn").addEventListener("click", handleCopyIdOnly);
       document.getElementById("copyIdBox").addEventListener("click", handleCopyIdOnly);
 
-      document.getElementById("copyKeywordBtn").addEventListener("click", function () {
+      function handleCopyKeyword() {
         copyText(keywordText).then(function () {
           showToast("已复制暗号：" + keywordText);
+        });
+      }
+
+      document.getElementById("copyKeywordBtn").addEventListener("click", handleCopyKeyword);
+      document.getElementById("copyKeywordWaBtn").addEventListener("click", handleCopyKeyword);
+
+      document.getElementById("copyWaLinkBtn").addEventListener("click", function () {
+        copyText(WA_URL).then(function () {
+          showToast("已复制 WhatsApp 直连链接");
         });
       });
     })();
